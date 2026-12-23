@@ -236,7 +236,7 @@ After running these commands, the ONNX files were saved in the `runs/train/norma
 
 ### 2. Network Visualization with Netron
 
-I used Netron, a web-based neural network visualization tool, to inspect the exported models:
+I used Netron, a web-based neural network visualization tool, to inspect the exported model:
 
 1. I visited the Netron website at https://netron.app
 2. Uploaded my ONNX model files by clicking "Open" in the top-left corner
@@ -246,9 +246,6 @@ Netron displayed the complete architecture of the models, showing all layers, pa
 
 ![Netron (Normal Model)](./assets/view_ONNX_model.png)
 *Netron visualization of the standard YOLOv5s model architecture*
-
-![Netron (Tuned Model)](./assets/view_ONNX_model2.png)
-*Netron visualization of the hyperparameter-tuned model architecture*
 
 ### 3. REST API Implementation with FastAPI
 
